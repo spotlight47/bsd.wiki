@@ -1,0 +1,1 @@
+Welcome to the bsd wiki!  The purpose of this project is to chart my progress in learning BSD.  To date, I've installed TrueOS (FreeBSD 11) and OpenBSD 6.0 on two different laptops.  I also have a Raspberry Pi that I use as a means to log into a shell account to access NetBSD.
